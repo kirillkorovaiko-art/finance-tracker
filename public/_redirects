@@ -1,0 +1,3 @@
+/* Netlify static hosting config: serve SPA entry for app routes */
+/* /assets/* /assets/:splat 200
+/ /index.html 200
